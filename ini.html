@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Score board</title>
+    <link rel="stylesheet" href="ini.css">
+</head>
+<body>
+    <div class="scoreboard">
+ 
+        <div class="team">
+            <h2>Team A</h2>
+            <P id="teamAScore">0</P>
+            <div class="btn-container">
+                <button onclick="increamentScore('teamA')">+</button>
+                <button onclick="decreamentScore('teamA')">-</button>
+
+            </div>
+
+            </div>
+
+         <button id="reset-btn" onclick="resetScores()">Reset</button>
+
+         <div class="team">
+            <h2>Team B</h2>
+            <P id="teamBScore">0</P>
+            <div class="btn-container">
+                <button onclick="increamentScore('teamB')">+</button>
+                <button onclick="decreamentScore('teamB')">-</button>
+
+            </div>
+
+        </div>
+
+    </div>
+<script src="ini.js"></script>
+
+        
+
+</body>
+</html>
